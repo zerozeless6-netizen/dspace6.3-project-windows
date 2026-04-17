@@ -1,0 +1,15 @@
+# DSpace .gitignore
+target/
+*.log
+*.tmp
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+local.cfg
+dspace/config/local.cfg
+dspace/modules/jspui/target/
+dspace/modules/xmlui/target/
+node_modules/
+dist/
