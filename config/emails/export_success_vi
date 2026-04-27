@@ -1,0 +1,18 @@
+# Email sent to DSpace users when they successfully export an item or collection.
+#
+# Parameters: {0} is expanded to a special URL
+#             {1} configurable time (hours) an export file will be kept
+#
+# See org.dspace.core.Email for information on the format of this file.
+#
+Subject: DSpace - Tai lieu yeu cau da duoc xuat khau thanh cong
+Tai lieu yeu cau da duoc xuat khau thanh cong va san sang de tai xuong.
+
+Ban co the tai xuong bang cach truy cap vao duong dan sau:
+{0}
+
+Tap tin se ton tai trong thoi gian it nhat {1} gio.  
+
+
+DSpace
+

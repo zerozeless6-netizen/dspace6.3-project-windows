@@ -1,0 +1,23 @@
+# Rejection email message
+#
+# {0}  Title of submission
+# {1}  Name of collection
+# {2}  Name of the rejector
+# {3}  Reason for the rejection
+# {4}  Link to 'My DSpace' page
+#
+Subject: DSpace: Tu choi tai lieu
+
+Ban da tai tai lieu: {0}
+
+Vao bo suu tap: {1}
+
+Tai lieu ban tai len da bi tu choi boi {2}
+voi ly do sau:
+
+{3}
+
+Tai lieu ban tai len da bi xoa. Ban co the truy cap vao tai lieu nay trong trang "Dspace cua toi": 
+{4}
+
+DSpace

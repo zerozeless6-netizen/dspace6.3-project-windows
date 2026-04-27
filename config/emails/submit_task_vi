@@ -1,0 +1,23 @@
+# Workflow task email message
+#
+# {0}  Title of submission
+# {1}  Name of collection
+# {2}  submitter's name
+# {3}  Description of task
+# {4}  link to 'my DSpace' page 
+#
+Subject: DSpace: Ban co nhiem vu moi
+
+Mot tai lieu moi vua duoc tai len:
+
+Nhan de:        {0}
+Bo suu tap:   {1}
+Duoc tai len boi:  {2}
+
+{3}
+
+De yeu cau nhiem vu nay, vui long vao trang "Dspace cua toi": {4}
+
+Cam on!
+
+DSpace

@@ -1,0 +1,18 @@
+# Email sent to DSpace users when they successfully export an item or collection.
+#
+# Parameters: {0} the export error
+#             {1} the URL to the feedback page
+#             
+#
+# See org.dspace.core.Email for information on the format of this file.
+#
+Subject: DSpace - Tai lieu yeu cau xuat khau khong thanh cong.
+Tai lieu ban yeu cau xuat khau khong thanh cong vi ly do:
+ {0}
+
+Vui long lien he Quan tri he thong thu vien so de duoc ho tro:
+ {1}
+
+
+DSpace
+

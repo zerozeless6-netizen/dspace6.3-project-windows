@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<document xmlns="http://di.tamu.edu/DRI/1.0/" xmlns:i18n="http://apache.org/cocoon/i18n/2.1" version="1.1">
+<body>
+<div id="file.news.div.news" n="news" rend="primary">
+    <!-- ============================================================== -->
+    <!-- ADMINISTRATOR: EDIT THIS SECTION TO CHANGE HOMEPAGE CONTENT  -->
+    <!-- You can use basic HTML like <p>, <ul>, <li>, <strong>, <a>     -->
+    <!-- ============================================================== -->
+    <head>Chào mừng bạn đến với Kho lưu trữ số DSpace</head>
+    
+    <p><strong>DSpace</strong> là phần mềm mã nguồn mở để quản lý kho lưu trữ tài liệu số, phục vụ công tác sưu tầm, bảo quản và phân phối các tài liệu học thuật. Kho lưu trữ số có vai trò quan trọng trong việc bảo vệ các di sản tri thức của nhà trường, đồng thời tạo điều kiện cho các nhà nghiên cứu dễ dàng truy cập và kết nối.</p>
+    
+    <p>Nếu bạn cần hỗ trợ, xin vui lòng truy cập chức năng <a href="/xmlui/feedback">Góp ý (Feedback)</a> hoặc theo đường dẫn Liên hệ trên thanh Menu.</p>
+</div>
+</body>
+<options/>
+<meta>
+<userMeta/>
+<pageMeta/>
+<repositoryMeta/>
+</meta>
+</document>

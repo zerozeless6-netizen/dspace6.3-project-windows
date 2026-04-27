@@ -1,0 +1,18 @@
+# DSpace ignore files
+assetstore/
+solr/
+log/
+temp/
+var/
+exports/
+imports/
+upload/
+handle-server/
+webapps/
+# Ignore binary libraries if you only want to track config/source
+lib/
+# Ignore compiled classes
+*.class
+# OS generated files
+.DS_Store
+Thumbs.db

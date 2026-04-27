@@ -1,0 +1,12 @@
+# E-mail sent to DSpace users when they register for an account
+#
+# Parameters: {0} is expanded to a special registration URL
+#
+# See org.dspace.core.Email for information on the format of this file.
+#
+Subject: Dang ky tai khoan Thu vien so
+De hoan thanh dang ky vao Thu vien so, vui long nhap chuot vao lien ket sau:
+
+  {0}
+
+Neu ban can ho tro vui long lien he quan tri he thong Thu vien so DSpace

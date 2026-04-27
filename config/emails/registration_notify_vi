@@ -1,0 +1,17 @@
+# Registration notification email
+#
+# Parameters: {0} The name of the DSpace instance
+#             {1} The URL of the DSpace instance 
+#             {2} Name:
+#             {3} Email:
+#             {4} Registration Date:
+#
+# See org.dspace.core.Email for information on the format of this file.
+#
+Subject: Thong bao dang ky tai khoan
+
+Mot nguoi dung da dang ky vao {0} tai {1}:
+
+Ten:                   {2}
+Email:                  {3}
+Ngay:                   {4}

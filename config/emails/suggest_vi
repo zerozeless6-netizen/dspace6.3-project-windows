@@ -1,0 +1,28 @@
+# E-mail sent with the information filled out in a suggest form.
+#
+# Parameters: {0} recipient name
+#             {1} sender name
+#             {2} repository name
+#             {3} item title
+#             {4} item handle URI
+#             {5} item local URL - may be used in lieu of {4} if not using handle server
+#             {6} collection name
+#             {7} sender message 
+# See org.dspace.core.Email for information on the format of this file.
+#
+Subject: Tai lieu ban quan tam co trong DSpace
+
+Xin chao {0}:
+
+{1} yeu cau chung toi gui ban email nay lien quan den mot tai lieu co trong {2}.
+
+Nhan de: {3}
+Vi tri: {5}
+Trong bo suu tap: {6}
+Tin nhan: {7}
+
+He thong luu tru so thu nhan, luu tru, lap chi muc, bao quan va phan phoi tai lieu so.
+De biet them thong tin, vao trang www.dspace.org
+
+
+DSpace

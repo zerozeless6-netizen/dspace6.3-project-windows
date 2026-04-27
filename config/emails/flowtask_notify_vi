@@ -1,0 +1,22 @@
+# Workflow curation task notification email message
+#
+# {0}  Title of submission
+# {1}  Name of collection
+# {2}  Submitter's name
+# {3}  Name of task operating
+# {4}  Task result
+# {5}  Workflow action taken
+#
+Subject: DSpace: Bao cao cong viec
+
+Nhan de:	{0}
+Bo suu tap:	{1}
+Gui len boi:	{2}
+
+Nhiem vu {3} da duoc thuc hien voi ket qua nhu sau:
+
+{4}
+
+Tai lieu da duoc dua vao: {5}
+
+DSpace

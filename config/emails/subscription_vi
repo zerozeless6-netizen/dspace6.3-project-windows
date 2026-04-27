@@ -1,0 +1,12 @@
+# E-mail sent to DSpace users when new items appear in collections they are
+# subscribed to
+#
+# Parameters: {0} is the details of the new collections and items
+# See org.dspace.core.Email for information on the format of this file.
+#
+Subject: Dang ky nhan tin tu Thu vien so DSpace
+Co tai lieu moi trong nhung bo suu tap ban dang ky nhan tin:
+
+{0}
+
+DSpace
