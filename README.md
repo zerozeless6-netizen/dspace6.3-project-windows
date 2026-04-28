@@ -1,69 +1,42 @@
+# Đồ án: Triển Khai và Tùy Biến Hệ Thống Thư Viện Số DSpace 6.3
 
-# DSpace
+[![DSpace Version](https://img.shields.io/badge/DSpace-6.3-blue.svg)](https://dspace.lyrasis.org/)
+[![Java Version](https://img.shields.io/badge/Java-8-orange.svg)]()
+[![Tomcat Version](https://img.shields.io/badge/Tomcat-9.0-green.svg)]()
 
-[![Build Status](https://travis-ci.org/DSpace/DSpace.png?branch=master)](https://travis-ci.org/DSpace/DSpace)
+Đây là mã nguồn phục vụ cho đồ án xây dựng hệ thống thư viện số dựa trên nền tảng mã nguồn mở DSpace. Dự án đã được tinh chỉnh, cấu hình và tùy biến giao diện (JSPUI) để phù hợp với yêu cầu thực tế triển khai trên môi trường Windows Server.
 
-[DSpace Documentation](https://wiki.duraspace.org/display/DSDOC/) | 
-[DSpace Releases](https://github.com/DSpace/DSpace/releases) |
-[DSpace Wiki](https://wiki.duraspace.org/display/DSPACE/Home) | 
-[Support](https://wiki.duraspace.org/display/DSPACE/Support)
+## 📖 Giới thiệu
 
-DSpace open source software is a turnkey repository application used by more than 
-1000+ organizations and institutions worldwide to provide durable access to digital resources.
-For more information, visit http://www.dspace.org/
+Hệ thống được xây dựng nhằm mục đích lưu trữ, quản lý và phân phối các tài nguyên số (luận văn, tài liệu, hình ảnh, video...). Mã nguồn trong kho lưu trữ này chứa phần đã được biên dịch và cấu hình lại (deployment folder), bao gồm các tùy chỉnh về mặt giao diện người dùng và chức năng để tối ưu hóa trải nghiệm.
 
-## Downloads
+## 🚀 Các tính năng và tùy biến nổi bật (Customizations)
 
-The latest release of DSpace can be downloaded from the [DSpace website](http://www.dspace.org/latest-release/) or from [GitHub](https://github.com/DSpace/DSpace/releases).
+So với mã nguồn DSpace 6.3 gốc, đồ án này đã được thực hiện các nâng cấp và tùy biến sau:
+- **Tùy biến Giao diện (JSPUI):** Chỉnh sửa giao diện người dùng với Bootstrap, tùy biến CSS (`dspace-theme.css`), cấu trúc lại Layout (Header, Navbar, Sidebar) để phù hợp với bộ nhận diện thương hiệu của trường/thư viện.
+- **Hỗ trợ Media:** Tích hợp HTML5 Video Player cho phép xem trực tiếp các file MP4 ngay trên trình duyệt mà không cần tải về.
+- **Cấu hình hệ thống:** Tối ưu hóa dung lượng tải lên (Upload Max File Size) để hỗ trợ các tài liệu và video có dung lượng lớn.
+- **Bảo mật:** Đã xử lý bóc tách các thông tin nhạy cảm (Mật khẩu Database, Email App Password) ra khỏi hệ thống quản lý phiên bản Git (`.gitignore`).
 
-Past releases are all available via GitHub at https://github.com/DSpace/DSpace/releases
+## 🛠️ Công nghệ sử dụng
 
-## Documentation / Installation
+- **Mã nguồn lõi:** DSpace 6.3
+- **Giao diện:** JSPUI (JavaServer Pages) / HTML5 / CSS / Bootstrap
+- **Cơ sở dữ liệu:** PostgreSQL 9.6+
+- **Máy chủ Web (Web Server):** Apache Tomcat 9.0
+- **Tìm kiếm & Indexing:** Apache Solr (Tích hợp sẵn cùng DSpace)
+- **Môi trường chạy:** Windows 
 
-Documentation for each release may be viewed online or downloaded via our [Documentation Wiki](https://wiki.duraspace.org/display/DSDOC/). 
+## 📂 Cấu trúc thư mục dự án
 
-The latest DSpace Installation instructions are available at:
-https://wiki.duraspace.org/display/DSDOC6x/Installing+DSpace
+Kho lưu trữ này lưu trữ cấu trúc thư mục chạy thực tế (không phải mã nguồn gốc), một số thư mục đáng chú ý bao gồm:
 
-Please be aware that, as a Java web application, DSpace requires a database (PostgreSQL or Oracle) 
-and a servlet container (usually Tomcat) in order to function.
-More information about these and all other prerequisites can be found in the Installation instructions above.
-
-## Contributing
-
-DSpace is a community built and supported project. We do not have a centralized development or support team, 
-but have a dedicated group of volunteers who help us improve the software, documentation, resources, etc.
-
-We welcome contributions of any type. Here's a few basic guides that provide suggestions for contributing to DSpace:
-* [How to Contribute to DSpace](https://wiki.duraspace.org/display/DSPACE/How+to+Contribute+to+DSpace): How to contribute in general (via code, documentation, bug reports, expertise, etc)
-* [Code Contribution Guidelines](https://wiki.duraspace.org/display/DSPACE/Code+Contribution+Guidelines): How to give back code or contribute features, bug fixes, etc.
-* [DSpace Community Advisory Team (DCAT)](https://wiki.duraspace.org/display/cmtygp/DSpace+Community+Advisory+Team): If you are not a developer, we also have an interest group specifically for repository managers. The DCAT group meets virtually, once a month, and sends open invitations to join their meetings via the [DCAT mailing list](https://groups.google.com/d/forum/DSpaceCommunityAdvisoryTeam).
-
-We also encourage GitHub Pull Requests (PRs) at any time. Please see our [Development with Git](https://wiki.duraspace.org/display/DSPACE/Development+with+Git) guide for more info.
-
-In addition, a listing of all known contributors to DSpace software can be
-found online at: https://wiki.duraspace.org/display/DSPACE/DSpaceContributors
-
-## Getting Help
-
-DSpace provides public mailing lists where you can post questions or raise topics for discussion.
-We welcome everyone to participate in these lists:
-
-* [dspace-community@googlegroups.com](https://groups.google.com/d/forum/dspace-community) : General discussion about DSpace platform, announcements, sharing of best practices
-* [dspace-tech@googlegroups.com](https://groups.google.com/d/forum/dspace-tech) : Technical support mailing list. See also our guide for [How to troubleshoot an error](https://wiki.duraspace.org/display/DSPACE/Troubleshoot+an+error).
-* [dspace-devel@googlegroups.com](https://groups.google.com/d/forum/dspace-devel) : Developers / Development mailing list
-
-Additional support options are listed at https://wiki.duraspace.org/display/DSPACE/Support
-
-DSpace also has an active service provider network. If you'd rather hire a service provider to 
-install, upgrade, customize or host DSpace, then we recommend getting in touch with one of our 
-[Registered Service Providers](http://www.dspace.org/service-providers).
-
-## Issue Tracker
-
-The DSpace Issue Tracker can be found at: https://jira.duraspace.org/projects/DS/summary
-
-## License
-
-DSpace source code is freely available under a standard [BSD 3-Clause license](https://opensource.org/licenses/BSD-3-Clause).
-The full license is available at http://www.dspace.org/license/
+```text
+├── config/             # Chứa các tệp tin cấu hình (dspace.cfg, local.cfg đã được ẩn)
+├── webapps/            # Các ứng dụng web được triển khai lên Tomcat
+│   ├── jspui/          # Giao diện JSPUI đã được tùy biến
+│   ├── solr/           # Ứng dụng tìm kiếm Solr
+│   └── xmlui/          # Giao diện XMLUI (Dự phòng)
+├── assetstore/         # [Ignored] Thư mục chứa các tệp tin số (File PDF, MP4,...)
+├── log/                # [Ignored] File log hệ thống
+└── lib/                # [Ignored] Các thư viện Java (.jar)
