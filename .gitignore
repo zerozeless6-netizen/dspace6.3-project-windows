@@ -16,3 +16,7 @@ lib/
 # OS generated files
 .DS_Store
 Thumbs.db
+
+# Ignore sensitive config files
+config/dspace.cfg
+config/local.cfg
